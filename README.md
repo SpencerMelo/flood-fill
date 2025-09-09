@@ -72,3 +72,9 @@ The application includes configurable parameters in `Main.java`:
 
 - Implement Stack-based flood fill (Depth-First Search)
 - Implement the dropdown functionality to switch between Queue and Stack algorithms
+
+## Example
+
+Here's an example of the application in action:
+
+![Flood Fill Example](./flood-fill.gif)
